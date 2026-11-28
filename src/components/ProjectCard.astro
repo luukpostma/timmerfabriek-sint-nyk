@@ -10,10 +10,10 @@ interface Props {
 
 const { project, headingLevel = 'h3', horizontal = false } = Astro.props;
 const Heading = headingLevel;
-const month = new Intl.DateTimeFormat('nl-NL', { month: 'long' }).format(project.data.date);
-const capitalizedMonth = month.charAt(0).toUpperCase() + month.slice(1);
-const formattedDate =
-  `${project.data.date.getDate()} ${capitalizedMonth}, ${project.data.date.getFullYear()}`;
+const { date } = project.data;
+const formattedDate = date
+  ? new Intl.DateTimeFormat('nl-NL', { day: 'numeric', month: 'long', year: 'numeric' }).format(date)
+  : undefined;
 ---
 
 <a
@@ -36,7 +36,7 @@ const formattedDate =
   <div class="project-card__content">
     <span class="project-card__category text-eyebrow">{project.data.category}</span>
     <Heading>{project.data.title}</Heading>
-    <time datetime={project.data.date.toISOString().slice(0, 10)}>{formattedDate}</time>
+    {date && <time datetime={date.toISOString().slice(0, 10)}>{formattedDate}</time>}
   </div>
 </a>
 

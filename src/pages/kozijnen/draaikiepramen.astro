@@ -1,9 +1,11 @@
 ---
 import ProductDetailPage from '../../components/ProductDetailPage.astro';
 import { productDetails } from '../../data/productDetails';
+import { getRelatedItemsForProduct } from '../../data/relatedContent';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const product = productDetails.draaikiepraam;
+const relatedItems = await getRelatedItemsForProduct('draaikiepraam');
 ---
 
 <BaseLayout
@@ -11,6 +13,6 @@ const product = productDetails.draaikiepraam;
   description="Een draaikiepraam kiept voor ventilatie of opent volledig voor frisse lucht. Op maat gemaakt in onze werkplaats in Sint Nicolaasga."
 >
   <main id="main-content" tabindex="-1">
-    <ProductDetailPage {...product} />
+    <ProductDetailPage {...product} {relatedItems} />
   </main>
 </BaseLayout>

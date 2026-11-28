@@ -1,9 +1,11 @@
 ---
 import ProductDetailPage from '../../components/ProductDetailPage.astro';
 import { productDetails } from '../../data/productDetails';
+import { getRelatedItemsForProduct } from '../../data/relatedContent';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const product = productDetails.beglazing;
+const relatedItems = await getRelatedItemsForProduct('beglazing');
 ---
 
 <BaseLayout
@@ -11,6 +13,6 @@ const product = productDetails.beglazing;
   description="Nieuwe beglazing met HR++ of triple glas, voor nieuwe kozijnen, deuren en schuifpuien of voor uw bestaande houten kozijn."
 >
   <main id="main-content" tabindex="-1">
-    <ProductDetailPage {...product} />
+    <ProductDetailPage {...product} {relatedItems} />
   </main>
 </BaseLayout>

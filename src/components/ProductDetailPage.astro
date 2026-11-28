@@ -4,6 +4,8 @@ import FaqSection from './FaqSection.astro';
 import ProductDetailBenefitsSection from './ProductDetailBenefitsSection.astro';
 import ProductChoicesSection from './ProductChoicesSection.astro';
 import ProductDetailHero from './ProductDetailHero.astro';
+import RelatedProductsSection from './RelatedProductsSection.astro';
+import type { ProductCardItem } from '../data/products';
 
 interface BreadcrumbItem {
   label: string;
@@ -32,6 +34,7 @@ interface Props {
   benefitsHeading: string;
   benefitsIntroduction: string;
   benefits: CardItem[];
+  relatedItems?: ProductCardItem[];
 }
 
 const {
@@ -47,6 +50,7 @@ const {
   benefitsHeading,
   benefitsIntroduction,
   benefits,
+  relatedItems = [],
 } = Astro.props;
 ---
 
@@ -69,3 +73,4 @@ const {
   {benefits}
 />
 <FaqSection />
+<RelatedProductsSection items={relatedItems} />

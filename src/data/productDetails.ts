@@ -480,7 +480,7 @@ export const productDetails = {
       },
       {
         title: 'Maatvoering',
-        description: 'We meten nauwkeurig in en bestellen de beglazing op maat bij onze glasleverancier, passend voor uw bestaande of nieuwe kozijn.',
+        description: 'Desgewenst meten we zelf in. We bestellen de beglazing op maat bij onze glasleverancier, passend voor uw bestaande of nieuwe kozijn. Plaatsing is in overleg mogelijk.',
         icon: 'ruler',
       },
       {

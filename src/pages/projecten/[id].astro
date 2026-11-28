@@ -23,7 +23,7 @@ const { project } = Astro.props;
 
 <BaseLayout
   title={`${project.data.title} | Timmerfabriek Sint Nyk`}
-  description={project.data.description}
+  description={project.data.metaDescription ?? project.data.description}
 >
   <main id="main-content" tabindex="-1">
     <ProjectDetailPage project={project} />

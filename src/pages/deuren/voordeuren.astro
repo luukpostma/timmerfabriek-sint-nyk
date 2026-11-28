@@ -1,9 +1,11 @@
 ---
 import ProductDetailPage from '../../components/ProductDetailPage.astro';
 import { productDetails } from '../../data/productDetails';
+import { getRelatedItemsForProduct } from '../../data/relatedContent';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const product = productDetails.voordeur;
+const relatedItems = await getRelatedItemsForProduct('voordeur');
 ---
 
 <BaseLayout
@@ -11,6 +13,6 @@ const product = productDetails.voordeur;
   description="Een houten voordeur op maat, met veel keuze in vlakverdeling, kleur en glas voor een uitnodigende entree. Gemaakt in onze eigen werkplaats."
 >
   <main id="main-content" tabindex="-1">
-    <ProductDetailPage {...product} />
+    <ProductDetailPage {...product} {relatedItems} />
   </main>
 </BaseLayout>

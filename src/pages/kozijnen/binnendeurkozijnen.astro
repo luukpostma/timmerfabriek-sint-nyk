@@ -1,9 +1,11 @@
 ---
 import ProductDetailPage from '../../components/ProductDetailPage.astro';
 import { productDetails } from '../../data/productDetails';
+import { getRelatedItemsForProduct } from '../../data/relatedContent';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const product = productDetails.binnendeurkozijn;
+const relatedItems = await getRelatedItemsForProduct('binnendeurkozijn');
 ---
 
 <BaseLayout
@@ -11,6 +13,6 @@ const product = productDetails.binnendeurkozijn;
   description="Een houten binnendeurkozijn als nauwkeurige overgang tussen deur, wand en interieur, volledig op maat."
 >
   <main id="main-content" tabindex="-1">
-    <ProductDetailPage {...product} />
+    <ProductDetailPage {...product} {relatedItems} />
   </main>
 </BaseLayout>

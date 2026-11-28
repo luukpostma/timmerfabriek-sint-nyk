@@ -1,9 +1,11 @@
 ---
 import ProductDetailPage from '../../components/ProductDetailPage.astro';
 import { productDetails } from '../../data/productDetails';
+import { getRelatedItemsForProduct } from '../../data/relatedContent';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const product = productDetails.vouwwand;
+const relatedItems = await getRelatedItemsForProduct('vouwwand');
 ---
 
 <BaseLayout
@@ -11,6 +13,6 @@ const product = productDetails.vouwwand;
   description="Een houten vouwwand op maat, zelf gemaakt in onze werkplaats in Sint Nicolaasga. De panelen vouwen opzij voor een brede opening naar tuin of terras."
 >
   <main id="main-content" tabindex="-1">
-    <ProductDetailPage {...product} />
+    <ProductDetailPage {...product} {relatedItems} />
   </main>
 </BaseLayout>

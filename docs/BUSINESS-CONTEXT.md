@@ -176,6 +176,7 @@ CONFIRMED and definitive — this is now the source of truth for visible NAP inf
 - Phone (visible/Dutch format): **06 83 41 85 27** — machine-readable `tel:` value: `+31683418527` (confirmed by owner 2026-11-28; replaces the earlier 06 10 47 88 36, which is no longer valid)
 - Email: **info@timmerfabrieksintnyk.nl**
 - KvK: **81150148**
+- Opening hours: **maandag t/m vrijdag van 08:00 tot 17:00 uur** (confirmed by owner 2026-11-28, matches the Google Business Profile). Shown on `/contact/`.
 - Production site URL: **https://timmerfabrieksintnyk.nl/**
 
 This data has been rolled out sitewide (Footer, ContactSection, privacyverklaring, `astro.config.mjs` `site`, canonical URLs, structured data). The previous development-placeholder phone number and KvK number are fully replaced.

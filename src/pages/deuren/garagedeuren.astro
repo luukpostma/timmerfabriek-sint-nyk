@@ -1,9 +1,11 @@
 ---
 import ProductDetailPage from '../../components/ProductDetailPage.astro';
 import { productDetails } from '../../data/productDetails';
+import { getRelatedItemsForProduct } from '../../data/relatedContent';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const product = productDetails.garagedeur;
+const relatedItems = await getRelatedItemsForProduct('garagedeur');
 ---
 
 <BaseLayout
@@ -11,6 +13,6 @@ const product = productDetails.garagedeur;
   description="Houten garagedeuren op maat, afgestemd op de breedte, hoogte en uitstraling van uw garage en gevel."
 >
   <main id="main-content" tabindex="-1">
-    <ProductDetailPage {...product} />
+    <ProductDetailPage {...product} {relatedItems} />
   </main>
 </BaseLayout>

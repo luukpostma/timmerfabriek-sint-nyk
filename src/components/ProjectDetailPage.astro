@@ -3,12 +3,15 @@ import { Image } from 'astro:assets';
 import { render, type CollectionEntry } from 'astro:content';
 import AboutSection from './AboutSection.astro';
 import FaqSection from './FaqSection.astro';
+import RelatedProductsSection from './RelatedProductsSection.astro';
+import { getRelatedProductItems } from '../data/relatedContent';
 
 interface Props {
   project: CollectionEntry<'projects'>;
 }
 
 const { project } = Astro.props;
+const relatedItems = getRelatedProductItems(project.data.relatedProducts);
 const { Content } = await render(project);
 ---
 
@@ -36,6 +39,11 @@ const { Content } = await render(project);
 
   <AboutSection />
   <FaqSection />
+  <RelatedProductsSection
+    items={relatedItems}
+    eyebrow="Gebruikt in dit project"
+    heading="Meer over deze producten"
+  />
 </article>
 
 <style>
