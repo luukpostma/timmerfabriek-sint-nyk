@@ -151,6 +151,7 @@ Status: **TO CONFIRM individually**, except:
 - The visible review block (score + review count) in the site's hero is **unverified/placeholder development data**.
 - Owner decision (2026-08-17): the review block stays visible in the UI unchanged for now — this is a temporary exception pending a proper Google Reviews integration later.
 - The score/count must not be reused, paraphrased, or relied on elsewhere on the site as a trust claim while it remains unverified.
+- CONFIRMED (owner, 2026-11-28): the company has a Google Business Profile. Its URL is not yet recorded here; do not link to it, add `sameAs`, or show reviews from it until the exact profile URL and NAP are confirmed.
 
 ## Claims — verification status
 - own workshop — **CONFIRMED**, see "Identity" / "Werkplaats en machines"
@@ -171,8 +172,8 @@ Status: **TO CONFIRM individually**, except:
 ## NAP / company data (definitive, 2026-08-17)
 CONFIRMED and definitive — this is now the source of truth for visible NAP information and technical SEO:
 - Business name: **Timmerfabriek Sint Nyk**
-- Address: **Bovenkuier 38, 8521 MG Sint Nicolaasga**
-- Phone (visible/Dutch format): **06 10 47 88 36** — machine-readable `tel:` value: `+31610478836`
+- Address: **Bovenkruier 38, 8521 MG Sint Nicolaasga** (spelling corrected 2026-11-28 to match the Google Business Profile; earlier "Bovenkuier" was a typo)
+- Phone (visible/Dutch format): **06 83 41 85 27** — machine-readable `tel:` value: `+31683418527` (confirmed by owner 2026-11-28; replaces the earlier 06 10 47 88 36, which is no longer valid)
 - Email: **info@timmerfabrieksintnyk.nl**
 - KvK: **81150148**
 - Production site URL: **https://timmerfabrieksintnyk.nl/**
@@ -189,8 +190,8 @@ Never publish placeholder data merely because it exists in the current codebase.
 
 ## Company
 - [ ] Exact trading/company name
-- [x] Correct public address — Bovenkuier 38, 8521 MG Sint Nicolaasga, see "NAP / company data (definitive, 2026-08-17)"
-- [x] Correct phone number — 06 10 47 88 36 / +31610478836
+- [x] Correct public address — Bovenkruier 38, 8521 MG Sint Nicolaasga, see "NAP / company data (definitive, 2026-08-17)"
+- [x] Correct phone number — 06 83 41 85 27 / +31683418527 (confirmed 2026-11-28)
 - [x] Correct email address — info@timmerfabrieksintnyk.nl
 - [x] Correct KvK number if it should be public — 81150148, published sitewide
 - [x] Year founded / history, if useful — trading name Timmerfabriek Sint Nyk started February 2026 (see "Start of Timmerfabriek Sint Nyk"); team craft experience (20+ years combined) predates this and is confirmed separately, see "Experience"
