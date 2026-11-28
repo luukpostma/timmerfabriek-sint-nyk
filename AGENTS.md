@@ -108,6 +108,7 @@ npm run deploy
 - Headings gebruiken Space Grotesk. Bodytekst, navigatie, UI en buttons gebruiken DM Sans.
 - Werk mobile-first.
 - Het primaire desktopbreakpoint is `64rem`; containerpadding wijzigt vanaf `48rem`.
+- `80rem` is het breakpoint voor de volledige desktopcompositie: de volledige header met utility- en desktopnavigatie, de grootste typografiestap en drie- of vierkolomsgrids. Onderbouwing: tussen 1024 en 1155px overlapt de desktopnavigatie het logo; zie `docs/RESPONSIVE-UI-UX-AUDIT.md`.
 - Gebruik geen extra breakpoint zonder concrete ontwerpreden.
 - Gebruik de globale `.container` voor alle uitgelijnde pagina-inhoud:
   - `max-width: 1280px`

@@ -306,7 +306,7 @@ import Phone from '../assets/icons/phone.svg';
   }
 
   .contact-section__breadcrumb a:hover {
-    color: var(--color-secondary);
+    color: var(--color-secondary-on-dark);
   }
 
   .contact-section__breadcrumb a:focus-visible,
@@ -425,7 +425,7 @@ import Phone from '../assets/icons/phone.svg';
   .contact-form textarea {
     width: 100%;
     padding: 0.75rem 1rem;
-    border: 1px solid #D4D4D4;
+    border: 1px solid var(--color-input-border);
     border-radius: 0.5rem;
     color: var(--color-heading);
     background-color: var(--color-white);
@@ -445,7 +445,7 @@ import Phone from '../assets/icons/phone.svg';
 
   .contact-form input::placeholder,
   .contact-form textarea::placeholder {
-    color: #858585;
+    color: var(--color-text);
   }
 
   .contact-form input:focus-visible,
@@ -453,7 +453,7 @@ import Phone from '../assets/icons/phone.svg';
     border-color: var(--color-secondary);
     outline: 2px solid var(--color-secondary);
     outline-offset: 2px;
-    box-shadow: 0 0 0 4px rgb(32 147 98 / 16%);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-secondary) 16%, transparent);
   }
 
   .contact-form__submit {
@@ -512,11 +512,11 @@ import Phone from '../assets/icons/phone.svg';
   }
 
   .contact-form__status[data-state='error'] {
-    color: #B42318;
+    color: var(--color-error);
   }
 
   .contact-form__status[data-state='validation'] {
-    color: #B42318;
+    color: var(--color-error);
   }
 
   .contact-form__noscript {

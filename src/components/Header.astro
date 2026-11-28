@@ -452,7 +452,13 @@ const currentPath = Astro.url.pathname.endsWith('/')
 
   .mobile-menu__link:hover,
   .mobile-menu__link[aria-current='page'] {
-    color: var(--color-secondary);
+    color: var(--color-secondary-on-dark);
+  }
+
+  .mobile-menu__link[aria-current='page'] {
+    text-decoration-line: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.375rem;
   }
 
   .mobile-menu__link--main {
@@ -537,7 +543,14 @@ const currentPath = Astro.url.pathname.endsWith('/')
     .desktop-header__utility-list a[aria-current='page'],
     .desktop-header__main-link:hover,
     .desktop-header__main-link[aria-current='page'] {
-      color: var(--color-secondary);
+      color: var(--color-secondary-on-dark);
+    }
+
+    .desktop-header__utility-list a[aria-current='page'],
+    .desktop-header__main-link[aria-current='page'] {
+      text-decoration-line: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.375rem;
     }
 
     .desktop-header__main-inner {

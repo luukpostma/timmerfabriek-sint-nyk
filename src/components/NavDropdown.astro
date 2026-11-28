@@ -105,7 +105,14 @@ const panelId = `${id}-panel`;
 
   .nav-dropdown__category-link:hover,
   .nav-dropdown__category-link[aria-current='page'] {
-    color: var(--color-secondary);
+    color: var(--color-secondary-on-dark);
+  }
+
+  .nav-dropdown__category-link[aria-current='page'],
+  .nav-dropdown__link[aria-current='page'] {
+    text-decoration-line: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.375rem;
   }
 
   .nav-dropdown__chevron {
@@ -192,7 +199,7 @@ const panelId = `${id}-panel`;
   .nav-dropdown--desktop:hover .nav-dropdown__toggle,
   .nav-dropdown--desktop .nav-dropdown__category-link[aria-current='page'],
   .nav-dropdown--desktop .nav-dropdown__toggle[aria-expanded='true'] {
-    color: var(--color-secondary);
+    color: var(--color-secondary-on-dark);
   }
 
   .nav-dropdown--desktop .nav-dropdown__panel {

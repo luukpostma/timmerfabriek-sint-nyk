@@ -19,9 +19,13 @@
   --color-white: #FFFFFF;
   --color-secondary: #1C8759;
   --color-secondary-hover: #18764e;
+  --color-secondary-on-dark: #3DB27C;
   --color-review-star: #FFC107;
   --color-hero-grid: #0A2741;
   --color-background: #F4F7F9;
+  --color-icon-muted: #8C8C8C;
+  --color-input-border: #8C8C8C;
+  --color-error: #B42318;
 
   /* 3. Typography primitives */
   --font-size-14: 0.875rem;
