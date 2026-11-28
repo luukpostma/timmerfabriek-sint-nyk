@@ -16,6 +16,7 @@ interface Props {
   contactHeading?: string;
   contactText?: string;
   imageOverrides?: Record<string, { image: ImageMetadata; alt: string }>;
+  eagerImageCount?: number;
 }
 
 const {
@@ -28,6 +29,7 @@ const {
   contactHeading = 'Zit uw kozijn er niet tussen?',
   contactText = 'Neem vrijblijvend contact met ons op om uw mogelijkheden te bespreken.',
   imageOverrides = {},
+  eagerImageCount = 0,
 } = Astro.props;
 const products: ProductCardItem[] = items.map((item, index) => {
   const imageOverride = imageOverrides[item.href];
@@ -53,8 +55,10 @@ const products: ProductCardItem[] = items.map((item, index) => {
     </header>
 
     <ul class="window-types__grid">
-      {products.map((product) => (
-        <li><ProductCard item={product} /></li>
+      {products.map((product, index) => (
+        <li>
+          <ProductCard item={product} loading={index < eagerImageCount ? 'eager' : 'lazy'} />
+        </li>
       ))}
 
       <li class="window-types__contact-card">

@@ -6,9 +6,10 @@ import type { ProductCardItem } from '../data/products';
 interface Props {
   item: ProductCardItem;
   headingLevel?: 'h2' | 'h3';
+  loading?: 'eager' | 'lazy';
 }
 
-const { item, headingLevel = 'h3' } = Astro.props;
+const { item, headingLevel = 'h3', loading = 'lazy' } = Astro.props;
 const Heading = headingLevel;
 ---
 
@@ -20,6 +21,7 @@ const Heading = headingLevel;
       alt={item.alt}
       widths={[384, 768, 960, 1440]}
       sizes="(min-width: 80rem) 384px, (min-width: 48rem) calc((100vw - 96px) / 2), calc(100vw - 32px)"
+      loading={loading}
     />
   </div>
 
