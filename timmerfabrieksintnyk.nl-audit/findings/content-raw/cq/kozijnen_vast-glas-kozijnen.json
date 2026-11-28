@@ -1,0 +1,17 @@
+{
+  "filler_score": 0,
+  "ai_pattern_score": 0,
+  "information_density": 0.132,
+  "repetition_score": 9,
+  "overall_quality": 69,
+  "flags": [
+    "low-density",
+    "thin-content"
+  ],
+  "matches": {
+    "filler": [],
+    "ai_patterns": []
+  },
+  "tokens": 227,
+  "unique_tokens": 126
+}

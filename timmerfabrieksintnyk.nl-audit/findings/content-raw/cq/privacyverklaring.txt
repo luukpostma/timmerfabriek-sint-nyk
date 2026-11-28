@@ -1,0 +1,75 @@
+Privacyverklaring
+Persoonsgegevens
+Timmerfabriek Sint Nyk respecteert uw privacy en gaat zorgvuldig en vertrouwelijk om met uw persoonsgegevens. Wij verwerken persoonsgegevens in overeenstemming met de geldende privacywetgeving, waaronder de Algemene Verordening Gegevensbescherming (AVG).
+Timmerfabriek Sint Nyk is verantwoordelijk voor de verwerking van persoonsgegevens zoals beschreven in deze privacyverklaring.
+Contactgegevens
+Timmerfabriek Sint NykBovenkuier 388521 MG Sint NicolaasgaNederlandE-mail: info@timmerfabrieksintnyk.nlTelefoon: 06 83 41 85 27KvK-nummer: 81150148
+Persoonsgegevens die wij verwerken
+Timmerfabriek Sint Nyk verwerkt uw persoonsgegevens wanneer u gebruikmaakt van onze diensten, contact met ons opneemt, een offerte aanvraagt en/of deze gegevens zelf aan ons verstrekt.
+Afhankelijk van uw aanvraag kunnen wij de volgende persoonsgegevens verwerken:
+- Voor- en achternaam
+- Bedrijfsnaam
+- Adresgegevens
+- E-mailadres
+- Telefoonnummer
+- Gegevens over uw aanvraag, project of gewenste producten
+- Overige persoonsgegevens die u zelf verstrekt, bijvoorbeeld via het contactformulier, per e-mail of telefonisch
+Wij verzamelen alleen persoonsgegevens die noodzakelijk zijn voor onze dienstverlening en bedrijfsvoering.
+Bijzondere en/of gevoelige persoonsgegevens
+Onze website en dienstverlening zijn niet gericht op het verzamelen van bijzondere of gevoelige persoonsgegevens. Wij verzoeken u daarom dergelijke gegevens niet via het contactformulier of per e-mail aan ons te verstrekken wanneer dit niet noodzakelijk is.
+Onze website en dienstverlening hebben daarnaast niet de intentie om persoonsgegevens te verzamelen van kinderen jonger dan 16 jaar zonder toestemming van een ouder of voogd.
+Bent u ervan overtuigd dat wij zonder toestemming persoonsgegevens van een minderjarige hebben ontvangen? Neem dan contact met ons op via info@timmerfabrieksintnyk.nl, zodat wij deze gegevens waar nodig kunnen verwijderen.
+Met welk doel en op basis van welke grondslag wij persoonsgegevens verwerken
+Timmerfabriek Sint Nyk verwerkt uw persoonsgegevens voor de volgende doeleinden:
+- Om uw contact- of offerteaanvraag te behandelen
+- Om een offerte voor u op te stellen
+- Om telefonisch of per e-mail contact met u op te nemen wanneer dit nodig is voor onze dienstverlening
+- Om afspraken met u te maken over bijvoorbeeld advies, inmeten, productie, levering of montage
+- Om een overeenkomst met u voor te bereiden en uit te voeren
+- Om onze producten en diensten aan u te kunnen leveren
+- Om onze administratie te voeren
+- Om te voldoen aan wettelijke verplichtingen
+- Om vragen, klachten en eventuele geschillen af te handelen
+Wij verwerken persoonsgegevens wanneer dit noodzakelijk is voor de voorbereiding of uitvoering van een overeenkomst, om te voldoen aan een wettelijke verplichting of wanneer wij daarvoor een gerechtvaardigd belang hebben.
+Wanneer een verwerking is gebaseerd op uw toestemming, kunt u deze toestemming op ieder moment intrekken.
+Bewaartermijn
+Timmerfabriek Sint Nyk bewaart uw persoonsgegevens niet langer dan noodzakelijk is voor de doeleinden waarvoor de gegevens zijn verzameld.
+Wanneer een aanvraag leidt tot een opdracht, kunnen relevante gegevens onderdeel worden van onze klant-, project- en financiële administratie. Voor bepaalde administratieve gegevens gelden wettelijke bewaartermijnen.
+Gegevens die niet langer noodzakelijk zijn en waarvoor geen wettelijke bewaarplicht geldt, worden verwijderd.
+Delen van persoonsgegevens met derden
+Timmerfabriek Sint Nyk verkoopt uw persoonsgegevens niet aan derden.
+Wij verstrekken persoonsgegevens alleen aan andere partijen wanneer dit noodzakelijk is voor onze dienstverlening, de uitvoering van een overeenkomst of om te voldoen aan een wettelijke verplichting.
+Hierbij kunt u bijvoorbeeld denken aan partijen die betrokken zijn bij onze:
+- Websitehosting en IT-dienstverlening
+- E-mailvoorziening
+- Financiële administratie
+- Levering of uitvoering van een opdracht
+Wanneer een externe partij in onze opdracht persoonsgegevens verwerkt, maken wij waar nodig afspraken over een passende beveiliging en vertrouwelijke verwerking van deze gegevens.
+Timmerfabriek Sint Nyk blijft verantwoordelijk voor persoonsgegevens die namens ons worden verwerkt.
+Contactformulier en Web3Forms
+Voor de technische afhandeling van het contactformulier maken wij gebruik van Web3Forms, een dienst van Web3Creative. Wanneer u het contactformulier verzendt, maakt uw browser rechtstreeks via een beveiligde HTTPS-verbinding contact met Web3Forms. Web3Forms verwerkt de inzending en stuurt deze door naar het e-mailadres van Timmerfabriek Sint Nyk dat aan het formulier is gekoppeld. Daarbij worden uw voornaam, achternaam, e-mailadres, eventueel telefoonnummer en de inhoud van uw bericht verzonden.
+Inzendingen worden maximaal 30 dagen in het Web3Forms-dashboard bewaard en daarna permanent verwijderd. Voor de beveiliging en werking van de dienst kunnen serverlogs daarnaast tijdelijk technische gegevens en persoonsgegevens bevatten. Volgens Web3Forms worden deze logs periodiek en uiterlijk na twee maanden verwijderd.
+De servers van Web3Forms bevinden zich in de Verenigde Staten. Door het contactformulier te gebruiken kunnen persoonsgegevens daarom buiten de Europese Economische Ruimte worden verwerkt. Wij beperken de via het formulier gevraagde gegevens tot wat nodig is om uw aanvraag te behandelen en beoordelen periodiek of de gebruikte dienst en waarborgen nog passend zijn.
+De publiek zichtbare Web3Forms-access key in het formulier is alleen een identificatie waarmee een inzending naar het gekoppelde e-mailadres wordt doorgestuurd. Deze sleutel geeft geen toegang tot uw ingezonden gegevens. Ter beperking van geautomatiseerd misbruik gebruikt het formulier het verborgen botcheck-veld van Web3Forms en hCaptcha. hCaptcha controleert of de inzending waarschijnlijk door een mens wordt gedaan. Alleen op de contactpagina maakt uw browser hiervoor verbinding met hCaptcha, een dienst van Intuition Machines, Inc. Daarbij kunnen technische gegevens zoals uw IP-adres, browserinformatie en interactiegegevens worden verwerkt. Op deze verwerking zijn ook de privacyverklaringen gebruiksvoorwaarden van hCaptcha van toepassing. Er worden door Timmerfabriek Sint Nyk geen analytics- of trackingcookies aan het formulier toegevoegd.
+Cookies en vergelijkbare technieken
+Timmerfabriek Sint Nyk gebruikt op dit moment geen cookies voor advertentiedoeleinden en geen trackingcookies waarmee uw surfgedrag voor marketingdoeleinden wordt gevolgd.
+De website kan gebruikmaken van technisch noodzakelijke functionaliteit om de website correct en veilig te laten functioneren. Hiervoor is geen toestemming nodig wanneer daarbij uitsluitend technisch noodzakelijke cookies of vergelijkbare technieken worden gebruikt.
+Wanneer wij in de toekomst analytische, marketing- of andere niet-noodzakelijke cookies of vergelijkbare technieken gaan gebruiken, zullen wij deze privacyverklaring waar nodig aanpassen en vooraf toestemming vragen wanneer dit wettelijk verplicht is.
+Gegevens inzien, aanpassen of verwijderen
+U heeft het recht om uw persoonsgegevens in te zien, te laten corrigeren of in bepaalde gevallen te laten verwijderen.
+Daarnaast kunt u, afhankelijk van de situatie, het recht hebben om:
+- Bezwaar te maken tegen de verwerking van uw persoonsgegevens
+- De verwerking van uw persoonsgegevens te laten beperken
+- Uw persoonsgegevens over te laten dragen
+- Eerder gegeven toestemming in te trekken
+Wilt u gebruikmaken van een van deze rechten of heeft u vragen over de verwerking van uw persoonsgegevens? Neem dan contact met ons op via info@timmerfabrieksintnyk.nl.
+Om te voorkomen dat wij persoonsgegevens aan de verkeerde persoon verstrekken, kunnen wij u vragen om aanvullende informatie waarmee wij uw identiteit kunnen controleren. Wij vragen daarbij niet meer persoonsgegevens dan noodzakelijk.
+Wij reageren binnen de wettelijke termijn op uw verzoek.
+Heeft u een klacht over de manier waarop wij met uw persoonsgegevens omgaan? Dan kunt u ook een klacht indienen bij de Autoriteit Persoonsgegevens.
+Hoe wij persoonsgegevens beveiligen
+Timmerfabriek Sint Nyk neemt de bescherming van uw persoonsgegevens serieus. Wij nemen passende technische en organisatorische maatregelen om persoonsgegevens te beschermen tegen verlies, misbruik, onbevoegde toegang, ongewenste openbaarmaking en ongeoorloofde wijziging.
+Heeft u de indruk dat uw persoonsgegevens niet goed zijn beveiligd of heeft u aanwijzingen voor misbruik? Neem dan contact met ons op via info@timmerfabrieksintnyk.nl.
+Wijzigingen
+Timmerfabriek Sint Nyk kan deze privacyverklaring aanpassen wanneer onze website, dienstverlening of de geldende wet- en regelgeving verandert.
+De meest actuele versie van deze privacyverklaring is altijd beschikbaar op onze website.
+Laatst bijgewerkt: 17 augustus 2026

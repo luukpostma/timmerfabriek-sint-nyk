@@ -1,0 +1,956 @@
+{
+  "title": "Houten maatwerk voor aannemers | Timmerfabriek Sint Nyk",
+  "meta_description": "Timmerfabriek Sint Nyk maakt houten kozijnen, deuren en schuifpuien voor aannemers, van enkelstuks tot seriematig maatwerk. Eigen productie in Sint Nicolaasga.",
+  "meta_robots": null,
+  "canonical": "https://timmerfabrieksintnyk.nl/voor-aannemers/",
+  "h1": [
+    "Maatwerk voor aannemers"
+  ],
+  "h2": [
+    "Wat kunnen we voor u produceren?",
+    "Van aanvraag tot levering",
+    "Maatwerk begint in onze eigen werkplaats",
+    "Vragen voor aannemers",
+    "Een project om te bespreken?",
+    "Producten",
+    "Overig",
+    "Contactgegevens"
+  ],
+  "h3": [
+    "Kozijnen",
+    "Deuren",
+    "Schuifpuien",
+    "Beglazing",
+    "Vouwwand",
+    "Aanvraag & tekeningen",
+    "Afstemming & offerte",
+    "Productie & levering",
+    "In welke regio leveren jullie voor aannemersprojecten?",
+    "Kunnen jullie vanaf bouwtekeningen produceren?",
+    "Kunnen jullie grotere aantallen leveren?",
+    "Welke beglazing kunnen jullie leveren?",
+    "Kunnen kozijnen afgewerkt worden geleverd?",
+    "Wat is de levertijd voor een aannemersproject?",
+    "Werken jullie alleen voor aannemers of ook voor particulieren?"
+  ],
+  "heading_outline": [
+    {
+      "level": 1,
+      "text": "Maatwerk voor aannemers"
+    },
+    {
+      "level": 2,
+      "text": "Wat kunnen we voor u produceren?"
+    },
+    {
+      "level": 3,
+      "text": "Kozijnen"
+    },
+    {
+      "level": 3,
+      "text": "Deuren"
+    },
+    {
+      "level": 3,
+      "text": "Schuifpuien"
+    },
+    {
+      "level": 3,
+      "text": "Beglazing"
+    },
+    {
+      "level": 3,
+      "text": "Vouwwand"
+    },
+    {
+      "level": 2,
+      "text": "Van aanvraag tot levering"
+    },
+    {
+      "level": 3,
+      "text": "Aanvraag & tekeningen"
+    },
+    {
+      "level": 3,
+      "text": "Afstemming & offerte"
+    },
+    {
+      "level": 3,
+      "text": "Productie & levering"
+    },
+    {
+      "level": 2,
+      "text": "Maatwerk begint in onze eigen werkplaats"
+    },
+    {
+      "level": 2,
+      "text": "Vragen voor aannemers"
+    },
+    {
+      "level": 3,
+      "text": "In welke regio leveren jullie voor aannemersprojecten?"
+    },
+    {
+      "level": 3,
+      "text": "Kunnen jullie vanaf bouwtekeningen produceren?"
+    },
+    {
+      "level": 3,
+      "text": "Kunnen jullie grotere aantallen leveren?"
+    },
+    {
+      "level": 3,
+      "text": "Welke beglazing kunnen jullie leveren?"
+    },
+    {
+      "level": 3,
+      "text": "Kunnen kozijnen afgewerkt worden geleverd?"
+    },
+    {
+      "level": 3,
+      "text": "Wat is de levertijd voor een aannemersproject?"
+    },
+    {
+      "level": 3,
+      "text": "Werken jullie alleen voor aannemers of ook voor particulieren?"
+    },
+    {
+      "level": 2,
+      "text": "Een project om te bespreken?"
+    },
+    {
+      "level": 2,
+      "text": "Producten"
+    },
+    {
+      "level": 2,
+      "text": "Overig"
+    },
+    {
+      "level": 2,
+      "text": "Contactgegevens"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/Logo.CbrtDGFE.svg",
+      "alt": "Timmerfabriek Sint Nyk",
+      "width": "216",
+      "height": "40",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": false
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/menu.CUcDPE1n.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/x.CHcORaB-.svg",
+      "alt": "",
+      "width": "24",
+      "height": "24",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/Logo.CbrtDGFE.svg",
+      "alt": "Timmerfabriek Sint Nyk",
+      "width": "216",
+      "height": "40",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": false
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/arrow-right-small.Zu8Li0qh.svg",
+      "alt": "",
+      "width": "16",
+      "height": "16",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/Aannemer-hero.CaHPch3O_Z29msM9.webp",
+      "alt": "Houten maatwerkproductie voor aannemers",
+      "width": "1448",
+      "height": "1086",
+      "loading": "eager",
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Aannemer-hero.CaHPch3O_UcFWM.webp",
+          "descriptor": "480w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Aannemer-hero.CaHPch3O_Z1zDaW3.webp",
+          "descriptor": "640w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Aannemer-hero.CaHPch3O_1NNpp.webp",
+          "descriptor": "768w"
+        }
+      ],
+      "decorative": false
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/Kozijnen.C4n65ySW_Z1aw3C8.webp",
+      "alt": "Witte houten kozijnen in de gemetselde gevel van een woning",
+      "width": "1448",
+      "height": "1086",
+      "loading": "lazy",
+      "lazy_method": "native",
+      "resolved_src": null,
+      "srcset_candidates": [
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Kozijnen.C4n65ySW_ZiKU3o.webp",
+          "descriptor": "384w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Kozijnen.C4n65ySW_1w0uLv.webp",
+          "descriptor": "768w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Kozijnen.C4n65ySW_1KTpFQ.webp",
+          "descriptor": "960w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Kozijnen.C4n65ySW_ZczSLm.webp",
+          "descriptor": "1440w"
+        }
+      ],
+      "decorative": false
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/Voordeur.a04Ce6FH_ZhEI0R.webp",
+      "alt": "Moderne donkerblauwe houten voordeur met zijlichten",
+      "width": "1484",
+      "height": "1060",
+      "loading": "lazy",
+      "lazy_method": "native",
+      "resolved_src": null,
+      "srcset_candidates": [
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Voordeur.a04Ce6FH_2afW3I.webp",
+          "descriptor": "384w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Voordeur.a04Ce6FH_1Bblyx.webp",
+          "descriptor": "768w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Voordeur.a04Ce6FH_Z2vrT22.webp",
+          "descriptor": "960w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Voordeur.a04Ce6FH_1iDMHo.webp",
+          "descriptor": "1440w"
+        }
+      ],
+      "decorative": false
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/Schuifpui.ClDD-oFe_15MsUl.webp",
+      "alt": "Houten schuifpui tussen een woonkamer en tuin",
+      "width": "1571",
+      "height": "1001",
+      "loading": "lazy",
+      "lazy_method": "native",
+      "resolved_src": null,
+      "srcset_candidates": [
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Schuifpui.ClDD-oFe_ZCEXjb.webp",
+          "descriptor": "384w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Schuifpui.ClDD-oFe_Z2r9afc.webp",
+          "descriptor": "768w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Schuifpui.ClDD-oFe_Z1DV6hL.webp",
+          "descriptor": "960w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Schuifpui.ClDD-oFe_Z206P9I.webp",
+          "descriptor": "1440w"
+        }
+      ],
+      "decorative": false
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/Beglazing.CMBuRmkG_16PYJ7.webp",
+      "alt": "Detail van isolerende beglazing in een wit houten kozijn",
+      "width": "1537",
+      "height": "1023",
+      "loading": "lazy",
+      "lazy_method": "native",
+      "resolved_src": null,
+      "srcset_candidates": [
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Beglazing.CMBuRmkG_1l015U.webp",
+          "descriptor": "384w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Beglazing.CMBuRmkG_oNjB3.webp",
+          "descriptor": "768w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Beglazing.CMBuRmkG_15AwbG.webp",
+          "descriptor": "960w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Beglazing.CMBuRmkG_11Q04X.webp",
+          "descriptor": "1440w"
+        }
+      ],
+      "decorative": false
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/Vouwwand.B08JxMOb_ZhQaze.webp",
+      "alt": "Glazen vouwwand die een woonruimte met buiten verbindt",
+      "width": "1536",
+      "height": "1024",
+      "loading": "lazy",
+      "lazy_method": "native",
+      "resolved_src": null,
+      "srcset_candidates": [
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Vouwwand.B08JxMOb_ZCKyUg.webp",
+          "descriptor": "384w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Vouwwand.B08JxMOb_KFOtx.webp",
+          "descriptor": "768w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Vouwwand.B08JxMOb_Z1SjaVi.webp",
+          "descriptor": "960w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Vouwwand.B08JxMOb_256WCJ.webp",
+          "descriptor": "1440w"
+        }
+      ],
+      "decorative": false
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/Overons.Cs91K0ws_ZC5B2Y.webp",
+      "alt": "",
+      "width": "1448",
+      "height": "1086",
+      "loading": "lazy",
+      "lazy_method": "native",
+      "resolved_src": null,
+      "srcset_candidates": [
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Overons.Cs91K0ws_Z1VOESh.webp",
+          "descriptor": "768w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Overons.Cs91K0ws_Z71VTA.webp",
+          "descriptor": "1024w"
+        },
+        {
+          "url": "https://timmerfabrieksintnyk.nl/_astro/Overons.Cs91K0ws_1Gnlne.webp",
+          "descriptor": "1440w"
+        }
+      ],
+      "decorative": true
+    },
+    {
+      "src": "https://timmerfabrieksintnyk.nl/_astro/Logo.CbrtDGFE.svg",
+      "alt": "Timmerfabriek Sint Nyk",
+      "width": "216",
+      "height": "40",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": false
+    }
+  ],
+  "links": {
+    "internal": [
+      {
+        "href": "https://timmerfabrieksintnyk.nl/",
+        "text": "",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/",
+        "text": "Kozijnen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/vast-glas-kozijnen/",
+        "text": "Vast glas kozijnen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/draaikiepramen/",
+        "text": "Draaikiepramen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/draairamen/",
+        "text": "Draairamen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/deurkozijnen/",
+        "text": "Deurkozijnen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/binnendeurkozijnen/",
+        "text": "Binnendeurkozijnen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/deuren/",
+        "text": "Deuren",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/deuren/voordeuren/",
+        "text": "Voordeuren",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/deuren/achterdeuren/",
+        "text": "Achterdeuren",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/deuren/garagedeuren/",
+        "text": "Garagedeuren",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/deuren/binnendeuren/",
+        "text": "Binnendeuren",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/schuifpuien/",
+        "text": "Schuifpuien",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/beglazing/",
+        "text": "Beglazing",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/vouwwanden/",
+        "text": "Vouwwanden",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/projecten/",
+        "text": "Projecten",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/over-ons/",
+        "text": "Over ons",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/voor-aannemers/",
+        "text": "Voor aannemers",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/contact/",
+        "text": "Contact",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/contact/",
+        "text": "Offerte aanvragen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/projecten/",
+        "text": "Projecten",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/over-ons/",
+        "text": "Over ons",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/voor-aannemers/",
+        "text": "Voor aannemers",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/contact/",
+        "text": "Contact",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/",
+        "text": "",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/",
+        "text": "Kozijnen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/vast-glas-kozijnen/",
+        "text": "Vast glas kozijnen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/draaikiepramen/",
+        "text": "Draaikiepramen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/draairamen/",
+        "text": "Draairamen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/deurkozijnen/",
+        "text": "Deurkozijnen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/binnendeurkozijnen/",
+        "text": "Binnendeurkozijnen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/deuren/",
+        "text": "Deuren",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/deuren/voordeuren/",
+        "text": "Voordeuren",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/deuren/achterdeuren/",
+        "text": "Achterdeuren",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/deuren/garagedeuren/",
+        "text": "Garagedeuren",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/deuren/binnendeuren/",
+        "text": "Binnendeuren",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/schuifpuien/",
+        "text": "Schuifpuien",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/beglazing/",
+        "text": "Beglazing",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/vouwwanden/",
+        "text": "Vouwwanden",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/contact/",
+        "text": "Offerte aanvragen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/",
+        "text": "Home",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/contact/",
+        "text": "Bespreek uw project",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/",
+        "text": "MaatwerkKozijnen Houten kozijnen op maat, van vast glas tot draaikiepramen, gemaakt in onze eigen we",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/deuren/",
+        "text": "Op maatDeuren Houten voor-, achter- en garagedeuren op maat, passend bij de stijl en maatvoering van",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/schuifpuien/",
+        "text": "Licht & ruimteSchuifpuien Houten schuifpuien op maat voor een lichte, open verbinding tussen woning ",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/beglazing/",
+        "text": "HR++ & triple glasBeglazing Isolerende beglazing met HR++ of triple glas voor bestaande of nieuwe ho",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/vouwwanden/",
+        "text": "Breed openenVouwwand Houten vouwwanden op maat om uw gevel in \u00e9\u00e9n keer breed te openen.",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/contact/",
+        "text": "Offerte aanvragen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/over-ons/",
+        "text": "Meer lezen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/contact/",
+        "text": "Bespreek uw project",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/",
+        "text": "",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/kozijnen/",
+        "text": "Kozijnen",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/deuren/",
+        "text": "Deuren",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/schuifpuien/",
+        "text": "Schuifpuien",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/beglazing/",
+        "text": "Beglazing",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/vouwwanden/",
+        "text": "Vouwwanden",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/",
+        "text": "Home",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/projecten/",
+        "text": "Projecten",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/over-ons/",
+        "text": "Over ons",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/voor-aannemers/",
+        "text": "Voor aannemers",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/contact/",
+        "text": "Contact",
+        "rel": []
+      },
+      {
+        "href": "https://timmerfabrieksintnyk.nl/privacyverklaring/",
+        "text": "Privacyverklaring",
+        "rel": []
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/31683418527",
+        "text": "",
+        "rel": [
+          "noopener",
+          "noreferrer"
+        ]
+      }
+    ]
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Carpenter",
+      "name": "Timmerfabriek Sint Nyk",
+      "url": "https://timmerfabrieksintnyk.nl/",
+      "telephone": "+31683418527",
+      "email": "info@timmerfabrieksintnyk.nl",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bovenkuier 38",
+        "postalCode": "8521 MG",
+        "addressLocality": "Sint Nicolaasga",
+        "addressCountry": "NL"
+      }
+    }
+  ],
+  "schema_invalid": {
+    "count": 0,
+    "samples": []
+  },
+  "open_graph": {},
+  "twitter_card": {},
+  "word_count": 586,
+  "hreflang": [],
+  "hidden_text": {
+    "chars": 3,
+    "by_source": {
+      "comment": 0,
+      "template": 0,
+      "noscript": 0,
+      "hidden_attr": 0,
+      "aria_hidden": 3,
+      "inline_style": 0,
+      "sr_only_class": 0
+    },
+    "collapsed_chars": 1318,
+    "samples": [
+      {
+        "source": "aria_hidden",
+        "chars": 1,
+        "text": "1"
+      },
+      {
+        "source": "aria_hidden",
+        "chars": 1,
+        "text": "2"
+      },
+      {
+        "source": "aria_hidden",
+        "chars": 1,
+        "text": "3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "summary": {
+    "health_score": 69,
+    "business_type": "Local Service (hybrid / service-area leaning)",
+    "top_findings": [
+      "Brand not found in search; indexation unverified without Search Console",
+      "No Google Business Profile, Maps or review links",
+      "Phone number in docs (06 10 47 88 36) conflicts with live site (06 83 41 85 27, commit 7c810bc)",
+      "Same kozijn FAQ on 19 pages; product pages about 50% shared copy",
+      "Cloudflare returns 403 to PerplexityBot despite robots.txt allow; no ai-input Content-Signal"
+    ],
+    "quick_wins": [
+      "Add initial-scale=1 to viewport meta",
+      "Remove duplicate User-agent: * group from public/robots.txt",
+      "Add real-date lastmod to sitemap",
+      "Eager first card row on /kozijnen/ and fetchpriority on eager heroes",
+      "Fix placeholder project dates and over-long project titles/descriptions"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 84,
+      "what_works": [
+        "All 22 URLs 200 over HTTP/2",
+        "Self-canonicals, single-hop redirects, real 404",
+        "Strong CSP and security headers",
+        "Valid sitemap covering all indexable URLs"
+      ],
+      "findings": [
+        {
+          "title": "Duplicate User-agent: * groups in robots.txt",
+          "severity": "Medium",
+          "description": "Cloudflare managed block plus public/robots.txt both declare User-agent: * Allow: /",
+          "recommendation": "Remove the repo duplicate"
+        },
+        {
+          "title": "Live build behind HEAD",
+          "severity": "Medium",
+          "description": "Live CSP style hashes differ from public/_headers at 28a2a73",
+          "recommendation": "Run npm run validate and deploy, then verify live headers"
+        },
+        {
+          "title": "No Open Graph / Twitter tags",
+          "severity": "Medium",
+          "description": "BaseLayout.astro emits none",
+          "recommendation": "Add OG/Twitter meta with existing image"
+        },
+        {
+          "title": "Viewport lacks initial-scale=1",
+          "severity": "Low",
+          "description": "BaseLayout.astro:58",
+          "recommendation": "Add initial-scale=1"
+        },
+        {
+          "title": "Sitemap has no lastmod",
+          "severity": "Low",
+          "description": "0 of 22 URLs",
+          "recommendation": "serialize() with real per-page dates"
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 58,
+      "what_works": [
+        "Claims stay within BUSINESS-CONTEXT",
+        "u/uw, no dashes, no filler",
+        "/voor-aannemers/ strong unique copy"
+      ],
+      "findings": [
+        {
+          "title": "Unverified review placeholder is the only trust signal",
+          "severity": "High",
+          "description": "Hero shows 4 Google reviews, unlinked",
+          "recommendation": "Link to real GBP once live; no rating schema"
+        },
+        {
+          "title": "Shared off-topic FAQ on 19 pages",
+          "severity": "High",
+          "description": "Same 192-word kozijn FAQ on door/schuifpui/vouwwand/glazing pages",
+          "recommendation": "Page-specific FAQ via FaqSection props"
+        },
+        {
+          "title": "Thin project pages",
+          "severity": "High",
+          "description": "36-40 unique words, no breadcrumb or related links",
+          "recommendation": "Add confirmed project facts and links"
+        },
+        {
+          "title": "Absolute in-house production claims",
+          "severity": "Medium",
+          "description": "'hele proces in eigen hand'",
+          "recommendation": "Align with confirmed facts (glass and parts bought in)"
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 66,
+      "what_works": [
+        "Unique titles and descriptions",
+        "One H1 per page, no heading skips"
+      ],
+      "findings": [
+        {
+          "title": "Weak internal linking between related products",
+          "severity": "High",
+          "description": "Product pages link only to Home, parent and contact",
+          "recommendation": "Add cross-links, links to /beglazing/ and projects"
+        },
+        {
+          "title": "Generic H1s",
+          "severity": "Medium",
+          "description": "'Kozijnen', 'Draaikiepraam'",
+          "recommendation": "Use mapped keyword phrasing"
+        },
+        {
+          "title": "Project titles/descriptions too long and dates suspect",
+          "severity": "Medium",
+          "description": "68-69 / 190-193 chars; '12 Juni, 2024' predates trade name",
+          "recommendation": "Shorten; confirm or remove dates"
+        },
+        {
+          "title": "houten kozijnen friesland has no owning page",
+          "severity": "Medium",
+          "description": "Mapped route does not exist",
+          "recommendation": "Owner decision: build or assign to homepage"
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 52,
+      "what_works": [
+        "Valid Carpenter JSON-LD on every page",
+        "NAP matches visible content",
+        "No FAQPage/HowTo/rating misuse"
+      ],
+      "findings": [
+        {
+          "title": "No @id and missing confirmed properties",
+          "severity": "High",
+          "description": "No identifier (KvK), areaServed, description, addressRegion, logo",
+          "recommendation": "Sitewide @graph per findings/schema.md"
+        },
+        {
+          "title": "No BreadcrumbList or WebSite",
+          "severity": "Medium",
+          "description": "Visible breadcrumbs unmarked",
+          "recommendation": "Add BreadcrumbList on nested pages"
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 88,
+      "what_works": [
+        "TTFB 0.18-0.37 s from Cloudflare cache",
+        "Small HTML/CSS/JS",
+        "All images have dimensions; CLS <= 0.002 measured in browser"
+      ],
+      "findings": [
+        {
+          "title": "CWV unmeasured",
+          "severity": "Info",
+          "description": "No CrUX/PSI key; Lighthouse run blocked",
+          "recommendation": "Add PSI key and re-run"
+        },
+        {
+          "title": "Six fonts without preload",
+          "severity": "Medium",
+          "description": "About 83 KB woff2",
+          "recommendation": "Preload two critical fonts, trim weights"
+        },
+        {
+          "title": "Possibly lazy LCP on /kozijnen/",
+          "severity": "Medium",
+          "description": "All cards loading=lazy",
+          "recommendation": "Eager first row"
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 55,
+      "what_works": [
+        "Fully server-rendered",
+        "Search/answer bots (OAI-SearchBot, ChatGPT-User, Claude-User, Googlebot, Bingbot) allowed",
+        "Training bots disallowed"
+      ],
+      "findings": [
+        {
+          "title": "PerplexityBot receives 403",
+          "severity": "High",
+          "description": "UA probe returned 403 though robots.txt allows",
+          "recommendation": "Check Cloudflare AI Crawl Control and align with intent"
+        },
+        {
+          "title": "No ai-input Content-Signal",
+          "severity": "High",
+          "description": "search=yes,ai-train=no,use=reference",
+          "recommendation": "Consider ai-input=yes"
+        },
+        {
+          "title": "Google-Extended block stops Gemini grounding",
+          "severity": "Medium",
+          "description": "Disallowed in managed block",
+          "recommendation": "Owner decision"
+        },
+        {
+          "title": "Thin entity and brand signals",
+          "severity": "High",
+          "description": "No sameAs, no third-party mentions",
+          "recommendation": "GBP, profiles, citations, then sameAs"
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 90,
+      "what_works": [
+        "WebP with srcset/sizes",
+        "Descriptive Dutch alt text",
+        "Decorative images correctly hidden"
+      ],
+      "findings": [
+        {
+          "title": "Large fallback images",
+          "severity": "Low",
+          "description": "215-334 KB at 1448w",
+          "recommendation": "AVIF or lower WebP quality"
+        },
+        {
+          "title": "Placeholder and misspelled assets",
+          "severity": "Info",
+          "description": "projecten-placeholder, Achtedeuren",
+          "recommendation": "Replace / rename"
+        }
+      ]
+    }
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Foundations",
+        "timeframe": "Week 1",
+        "items": [
+          "Verify GSC and Bing Webmaster Tools, submit sitemap",
+          "Owner: confirm phone number and update docs",
+          "Owner: create Google Business Profile, Bing Places, Apple Business Connect",
+          "Owner: decide PerplexityBot / Google-Extended in Cloudflare",
+          "Clean up robots.txt duplicate group and Content-Signal"
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Page-specific FAQ items",
+          "Internal cross-links and project breadcrumbs",
+          "Schema @graph + BreadcrumbList",
+          "Open Graph tags",
+          "Project dates, titles, descriptions",
+          "Technical quick wins (viewport, eager LCP, lastmod, font preload)",
+          "Tone down absolute production claims",
+          "Mobile CTA above the fold (design decision)"
+        ]
+      },
+      {
+        "name": "Phase 3: Content & Authority",
+        "timeframe": "Month 2",
+        "items": [
+          "Decide houten kozijnen friesland ownership",
+          "Expand product pages with confirmed facts; reposition schuifpuien",
+          "More real project pages",
+          "Citations and partner/supplier links",
+          "Replace review placeholder with real linked reviews"
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring & Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          "Drift baseline and compare per deploy",
+          "Measured CWV with PSI key",
+          "Monthly GSC review",
+          "Re-test AI crawler access after Cloudflare changes"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/"
+  }
+}
