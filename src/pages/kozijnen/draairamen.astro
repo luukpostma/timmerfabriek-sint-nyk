@@ -1,11 +1,13 @@
 ---
 import ProductDetailPage from '../../components/ProductDetailPage.astro';
 import { productDetails } from '../../data/productDetails';
+import { getProductFaqs } from '../../data/productFaqs';
 import { getRelatedItemsForProduct } from '../../data/relatedContent';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const product = productDetails.draairaam;
 const relatedItems = await getRelatedItemsForProduct('draairaam');
+const faqs = getProductFaqs('draairaam');
 ---
 
 <BaseLayout
@@ -13,6 +15,6 @@ const relatedItems = await getRelatedItemsForProduct('draairaam');
   description="Een draairaam opent in één beweging volledig, voor veel frisse lucht en vrij zicht naar buiten. Op maat voor uw project."
 >
   <main id="main-content" tabindex="-1">
-    <ProductDetailPage {...product} {relatedItems} />
+    <ProductDetailPage {...product} {relatedItems} {faqs} />
   </main>
 </BaseLayout>

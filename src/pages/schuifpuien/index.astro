@@ -1,11 +1,13 @@
 ---
 import ProductDetailPage from '../../components/ProductDetailPage.astro';
 import { productDetails } from '../../data/productDetails';
+import { getProductFaqs } from '../../data/productFaqs';
 import { getRelatedItemsForProduct } from '../../data/relatedContent';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const product = productDetails.schuifpui;
 const relatedItems = await getRelatedItemsForProduct('schuifpui');
+const faqs = getProductFaqs('schuifpui');
 ---
 
 <BaseLayout
@@ -13,6 +15,6 @@ const relatedItems = await getRelatedItemsForProduct('schuifpui');
   description="Een houten schuifpui op maat, verkrijgbaar in 2-, 3- of 4-delige uitvoering. Gemaakt in onze eigen werkplaats in Sint Nicolaasga."
 >
   <main id="main-content" tabindex="-1">
-    <ProductDetailPage {...product} {relatedItems} />
+    <ProductDetailPage {...product} {relatedItems} {faqs} />
   </main>
 </BaseLayout>

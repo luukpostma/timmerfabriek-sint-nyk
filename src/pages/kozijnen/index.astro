@@ -8,6 +8,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import CategoryHero from '../../components/CategoryHero.astro';
 import ContractorSection from '../../components/ContractorSection.astro';
 import FaqSection from '../../components/FaqSection.astro';
+import { kozijnenGeneralFaqs } from '../../data/productFaqs';
 import ProductDetailBenefitsSection from '../../components/ProductDetailBenefitsSection.astro';
 import WindowTypesSection from '../../components/WindowTypesSection.astro';
 import { mainNavigation } from '../../data/navigation';
@@ -92,6 +93,6 @@ const windowTypeLabels = [
       benefits={benefits}
     />
     <ContractorSection />
-    <FaqSection />
+    <FaqSection additionalItems={kozijnenGeneralFaqs} />
   </main>
 </BaseLayout>

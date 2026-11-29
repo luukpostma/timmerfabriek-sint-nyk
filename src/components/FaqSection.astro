@@ -12,12 +12,15 @@ interface Props {
   heading?: string;
   introduction?: string;
   items?: FaqItem[];
+  /** Extra vragen die vóór de gedeelde vragen uit de collectie komen. Wordt genegeerd als `items` is gezet. */
+  additionalItems?: FaqItem[];
 }
 
 const {
   heading = 'Heeft u vragen?',
   introduction = 'Bekijk de antwoorden op vragen die we regelmatig krijgen over maatwerk, levering en plaatsing.',
   items,
+  additionalItems = [],
 } = Astro.props;
 
 const faqEntries = items
@@ -31,14 +34,14 @@ const collectionFaqs = await Promise.all(
     Content: (await render(faq)).Content,
   })),
 );
-const faqs = items
-  ? items.map((item, index) => ({
-      id: `custom-${index + 1}`,
-      question: item.question,
-      answer: item.answer,
-      Content: undefined,
-    }))
-  : collectionFaqs;
+const toCustomFaqs = (list: FaqItem[]) =>
+  list.map((item, index) => ({
+    id: `custom-${index + 1}`,
+    question: item.question,
+    answer: item.answer,
+    Content: undefined,
+  }));
+const faqs = items ? toCustomFaqs(items) : [...toCustomFaqs(additionalItems), ...collectionFaqs];
 ---
 
 <section class="faq-section" aria-labelledby="faq-heading">

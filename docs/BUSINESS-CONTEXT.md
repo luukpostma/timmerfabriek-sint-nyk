@@ -78,6 +78,21 @@ Status: **TO CONFIRM individually**, except:
   - The glazing exception still applies here too: HR++ and triple glass are not self-manufactured for vouwwanden either — that glazing is ordered made-to-size from the glass supplier, same as elsewhere.
 - **Integrated walk-through door (loopdeur) in a vouwwand** — CONFIRMED (2026-08-17): a houten vouwwand from Timmerfabriek Sint Nyk can be executed with a loopdeur. One panel/section of the folding wall can function as a regular walk-through door, so the full folding wall doesn't need to be opened for everyday in-and-out use. This is a genuinely available configuration option, not merely a hypothetical.
 
+## Product details confirmed by owner (2026-11-29)
+CONFIRMED by the owner for FAQ copy (`src/data/productFaqs.ts`):
+- **Draaikiepramen** always open inward (kiepen or draaien). They cannot be fitted in an existing frame: a draaikiepraam needs a frame made for it, so it is always made together with a new frame. Triple glass is possible in a new draaikiepkozijn.
+- **Draairamen** always open outward. Loose windows (ramen) can be made for existing wooden frames, provided the frame is still in good condition.
+- **Achterdeuren** usually open outward; inward-opening only in special cases.
+- **New doors in an existing frame**: possible when the frame is still of good quality; otherwise door and frame are made together.
+- **Stomp and opdek**: both are made (binnendeuren and binnendeurkozijnen). Binnendeurkozijnen can have a bovenlicht.
+- **Garagedeuren**: in principle openslaande (side-hinged) wooden garage doors. A loopdeur is possible. Electric operation is not supplied by the company itself, but can be arranged via a third party.
+- **Schuifpuien**: hefschuifpuien. An existing schuifpui can be replaced by a new one made exactly to the existing opening; sometimes small adjustments are needed. Do not claim structural work (widening openings, lintels).
+- **Hang- en sluitwerk**: a large assortment is available. No security ratings (SKG etc.) are confirmed; do not claim them.
+- **Vast glas / beglazing**: the company works with binnenbeglazing (glass beads on the inside). A ventilation grille above the glass is possible. Older frames are often thinner than current frames, so triple glass does not always fit in existing frames; in new frames it does.
+- **Wood species**: mahonie for exterior frames (buitenkozijnen), meranti for interior frames (binnenkozijnen). Wood species for doors is not yet confirmed.
+- **Maintenance advice**: clean wooden frames thoroughly every year; that is the best maintenance and helps them last long. No repainting interval or guarantee is confirmed.
+- Vouwwand opening direction (inward/outward) and maximum number of panels are **not** confirmed.
+
 ## Customer groups
 - Private customers — CONFIRMED.
 - Contractors — CONFIRMED.

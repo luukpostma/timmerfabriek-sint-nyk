@@ -1,11 +1,13 @@
 ---
 import ProductDetailPage from '../../components/ProductDetailPage.astro';
 import { productDetails } from '../../data/productDetails';
+import { getProductFaqs } from '../../data/productFaqs';
 import { getRelatedItemsForProduct } from '../../data/relatedContent';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const product = productDetails.vastGlasKozijn;
 const relatedItems = await getRelatedItemsForProduct('vastGlasKozijn');
+const faqs = getProductFaqs('vastGlasKozijn');
 ---
 
 <BaseLayout
@@ -13,6 +15,6 @@ const relatedItems = await getRelatedItemsForProduct('vastGlasKozijn');
   description="Een vast glas kozijn zonder te openen delen: veel lichtinval en een rustig gevelbeeld, volledig op maat gemaakt."
 >
   <main id="main-content" tabindex="-1">
-    <ProductDetailPage {...product} {relatedItems} />
+    <ProductDetailPage {...product} {relatedItems} {faqs} />
   </main>
 </BaseLayout>
